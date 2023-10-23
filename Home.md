@@ -6,5 +6,6 @@ Here's a project documentation for Wistify web application project.
 * [Domain Model](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Domain-Model)
 * [Vision](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Vision)
 * [Requirements](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Requirements)
+* [User Stories](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/User-Stories)
 * [Task Board](https://github.com/users/Tharunthorn/projects/6)
 
