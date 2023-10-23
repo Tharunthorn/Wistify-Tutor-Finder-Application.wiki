@@ -7,5 +7,6 @@ Here's a project documentation for Wistify web application project.
 * [Vision](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Vision)
 * [Requirements](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Requirements)
 * [User Stories](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/User-Stories)
+* [Iteration 1 Plan](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Iteration-1-Plan)
 * [Task Board](https://github.com/users/Tharunthorn/projects/6)
 
