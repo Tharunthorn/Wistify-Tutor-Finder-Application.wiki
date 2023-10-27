@@ -3,7 +3,7 @@
 Here's a project documentation for Wistify web application project.
 
 * [Development Plan](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Development-Plan)
-* [Domain Model](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Domain-Model)
+* [Diagram](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Diagram)
 * [Vision](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Vision)
 * [Requirements](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Requirements)
 * [User Stories](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/User-Stories)
