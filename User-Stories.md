@@ -1,3 +1,4 @@
 | Title  | User Stories | Acceptance Criteria | Priority | Estimate |
 | ------------- | ------------- | ---- | :---: | :---: |
 | Authentication System  | As a tutor and learner, I want to be able to login/register without seeing any error. | <ul><li>Sign in button is usable.</li><li>Sign up button for two types of user learner/tutor (direct to different pages).</li><li>(Optional) Otp system for user-login as two-factor authentication.</li></ul> | M | 2 |
+| Search Functionality  | As a learner, I want to find a tutor with capability to teach specified subjects                                                               so that I can take a course with the suitable tutor and have a chance to have a better understanding about the subject | <ul><li>The learner will type the subject in searching the area and it will show the result of there interest</li></ul> | M | 2 |
