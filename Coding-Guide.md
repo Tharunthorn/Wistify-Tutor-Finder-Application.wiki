@@ -57,7 +57,7 @@ Testing-Login-Page
 
      ```
      try:
-          something_1
+          try_something
      except:
-          then_something
+          except_something
      ```
