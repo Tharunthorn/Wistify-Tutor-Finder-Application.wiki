@@ -34,6 +34,13 @@ Testing-Login-Page
 - Naming convention
 
      - Backend using **snake_case**
+
      ```
      variable_a = 1
+     ```
+
+     - Frontend using **PascalCase**
+
+     ```
+     VariableOne = 1
      ```
