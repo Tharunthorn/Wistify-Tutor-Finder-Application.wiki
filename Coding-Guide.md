@@ -1,4 +1,4 @@
-## File names
+## File naming
 
 - One word using **lowercase**
 
@@ -18,7 +18,7 @@ python_code.py
 HelloWorld.vue
 ```
 
-## Branch names
+## Branch naming
 
 - Separate roles
 
@@ -36,6 +36,10 @@ Testing-Login-Page
 ```
 
 ## Code Formating Rules
+
+- Frontend
+
+     - Follow [Vue Style Guide](https://v2.vuejs.org/v2/style-guide/?redirect=true)
 
 - Backend
 
