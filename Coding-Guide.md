@@ -11,6 +11,12 @@ python.py
 python_code.py
 ```
 
+- For **Vue** files, using **PascalCase**
+
+```
+HelloWorld.vue
+```
+
 ## Branch names
 - Separate roles
 
