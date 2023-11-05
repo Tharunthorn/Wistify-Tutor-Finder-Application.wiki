@@ -1,4 +1,5 @@
 ## File names
+
 - One word using **lowercase**
 
 ```
@@ -18,6 +19,7 @@ HelloWorld.vue
 ```
 
 ## Branch names
+
 - Separate roles
 
 ```
@@ -63,3 +65,14 @@ Testing-Login-Page
      ```
 
 - Use guard clauses instead of nested “if”
+
+## Comment style
+
+- Styling as **BELOW**. Please be **concise**
+
+```
+#This line will do something.
+do_something
+#This line will do another thing. But also equal to new thing.
+another_thing = new_thing
+```
