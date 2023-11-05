@@ -66,7 +66,7 @@ Testing-Login-Page
 
 - Use guard clauses instead of nested “if”
 
-## Comment style
+## Commenting style
 
 - Styling as **BELOW**. Please be **concise**
 
