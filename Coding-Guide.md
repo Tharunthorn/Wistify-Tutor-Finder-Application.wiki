@@ -50,3 +50,14 @@ Testing-Login-Page
      ```
      VariableOne = 1
      ```
+
+- Handling exception
+
+     - Always use **try** and **except**
+
+     ```
+     try:
+          something_1
+     except:
+          then_something
+     ```
