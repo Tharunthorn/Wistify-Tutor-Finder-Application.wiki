@@ -1,9 +1,9 @@
 ## File names
-- One word
+One word
 '''
 python.py
 '''
-- Two words or more
+Two words or more
 '''
 python_code.py
 '''
