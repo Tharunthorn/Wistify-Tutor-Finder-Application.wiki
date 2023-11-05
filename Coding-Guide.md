@@ -29,3 +29,7 @@ Testing-Login-Page
 
 ## Code Formating Rules
 - Follow **PEP8** coding standards
+
+## Coding Rules
+- Naming convention
+ - HH
