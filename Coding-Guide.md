@@ -61,3 +61,5 @@ Testing-Login-Page
      except:
           except_something
      ```
+
+- Use guard clauses instead of nested “if”
