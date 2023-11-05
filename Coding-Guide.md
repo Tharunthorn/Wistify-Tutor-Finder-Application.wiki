@@ -1,11 +1,11 @@
 ## File names
-- One word
+- One word using **lowercase**
 
 ```
 python.py
 ```
 
-- Two words or more
+- Two words or more using **snake_case**
 
 ```
 python_code.py
