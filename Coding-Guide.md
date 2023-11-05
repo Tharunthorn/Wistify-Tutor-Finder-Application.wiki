@@ -26,3 +26,6 @@ Back-End-Something
 ```
 Testing-Login-Page
 ```
+
+## Code Formating Rules
+- Follow PEP8 coding standards
