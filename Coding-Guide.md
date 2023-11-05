@@ -32,7 +32,8 @@ Testing-Login-Page
 
 ## Coding Rules
 - Naming convention
-     - Backend using **snake_case*
+
+     - Backend using **snake_case**
      ```
      variable_a = 1
      ```
