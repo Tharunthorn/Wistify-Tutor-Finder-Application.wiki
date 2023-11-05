@@ -28,4 +28,4 @@ Testing-Login-Page
 ```
 
 ## Code Formating Rules
-- Follow PEP8 coding standards
+- Follow **PEP8** coding standards
