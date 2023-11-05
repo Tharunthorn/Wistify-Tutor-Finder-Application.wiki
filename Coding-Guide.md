@@ -10,3 +10,13 @@ python.py
 ```
 python_code.py
 ```
+
+## Branch names
+- Separate roles
+
+```
+Front-End-something
+```
+```
+Back-End-something
+```
