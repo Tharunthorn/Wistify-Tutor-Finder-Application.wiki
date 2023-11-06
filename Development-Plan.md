@@ -6,13 +6,13 @@ At the beginning of each iteration, our team will have a discussion about the go
 
 # Timeline
 
-Iteration | Features
--- | --
-1  | Mockup of the landing page
-   | Write the User Stories
-   | Initialize a code into the Git Repository
-2  | Create the user interface
-   | Contribute the Code Guide
+| Iteration | Features |
+| :--: | -- |
+| 1  | Mockup of the landing page |
+|  | Write the User Stories |
+|  | Initialize a code into the Git Repository |
+| 2  | Create the user interface |
+|   | Contribute the Code Guide |
 
 
 # Milestones
