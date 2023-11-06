@@ -4,7 +4,7 @@ Here's a project documentation for Wistify web application project.
 
 * [Development Plan](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Development-Plan)
 * [Diagram](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Diagram)
-* [Vision](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Vision)
+* [Vision Statement](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Vision-Statement)
 * [Requirements](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Requirements)
 * [Coding Guide](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Coding-Guide)
 * [User Stories](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/User-Stories)
