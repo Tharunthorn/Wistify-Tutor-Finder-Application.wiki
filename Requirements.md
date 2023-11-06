@@ -6,4 +6,5 @@
 4. Every account will have their own profile which is also editable.
 5. Timetable is available to show booking between student and tutor.
 
-**NOTED: More requirements could be added**
+>[!NOTE]
+>**More requirements could be added**
