@@ -26,4 +26,5 @@ Objectives of this iteration is to speed run and cover most of the important fea
 4. Option in navigation bar is directing. to the correct page.
 
 ## Tasks
-All tasks were recorded on the [Iteration 3]
+
+All recorded tasks are recorded in [Iteration 3 Board](https://github.com/users/Tharunthorn/projects/6/views/3)
