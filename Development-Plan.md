@@ -17,14 +17,14 @@ Iteration | Features
 
 # Milestones
 
-Iteration | Milestone
--- | --
-1  | The application tasks can be identified with the reference of the user stories
-   | Mockup illustrates the figure of the landing page interface 
-2  | The user interface can be displayed from any devices
-   | Our team can follow the coding standards for the further coding implementation
-3  | 
-4  | 
+|Iteration | Milestone|
+|:-----:| ---- |
+| 1 | The application tasks can be identified with the reference of the user stories |
+|   | Mockup illustrates the figure of the landing page interface |
+| 2 | The user interface can be displayed from any devices |
+|   | Our team can follow the coding standards for the further coding implementation |
+| 3 |  |
+| 4 |  |
 
 # Technology and Tools
 1. Django Framework
