@@ -1,3 +1,6 @@
+>[!NOTE]
+>**More user stories could be added**
+
 | Title  | User Stories | Acceptance Criteria | Priority | Estimate |
 | :---: | ------------- | ---- | :---: | :---: |
 | Authentication System  | <ul><li>As a tutor and learner, I want to be able to login/register without seeing any error.</li></ul> | <ul><li>Sign in button is usable.</li><li>Sign up button for two types of user learner/tutor (direct to different pages).</li><li>(Optional) Otp system for user-login as two-factor authentication.</li></ul> | M | 2 |
@@ -6,6 +9,3 @@
 | Rating System  | <ul><li>As a learner, I want to give the stars and write a review to a tutor after taking a course so that other learners can see reviews and ratings for a tutor choosing consideration.</li><li>As a tutor, I want a fair and trustable rating score.</li></ul> | <ul><li>Rating scores are displaying correctly and calculated from average of total.</li></ul> | S | 3 |
 | Favorite System  | <ul><li>As a learner, I want a comment sorting system so that I can sort the comments by either popularity date published</li><li>As a tutor, I want a fair and trustable rating score.</li></ul> | <ul><li>After learner checked tutor as favorite, that tutor will be in learner favorite category.</li></ul> | C | 3 |
 | Booking System  | <ul><li>As a learner, I want to book tutor time so that I manage my time easier.</li></ul> | <ul><li>Booked time will show on personal time table</li></ul> | C | 3 |
-
->[!NOTE]
->**MORE USER STORIES COULD BE ADDED**
