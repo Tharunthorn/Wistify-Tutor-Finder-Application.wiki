@@ -7,7 +7,7 @@ At the beginning of each iteration, our team will have a discussion about the go
 # Timeline
 
 Iteration | Features
-1 | 
+1 | Mockup 
 
 
 # Milestones
