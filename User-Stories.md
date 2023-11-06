@@ -7,4 +7,5 @@
 | Favorite System  | <ul><li>As a learner, I want a comment sorting system so that I can sort the comments by either popularity date published</li><li>As a tutor, I want a fair and trustable rating score.</li></ul> | <ul><li>After learner checked tutor as favorite, that tutor will be in learner favorite category.</li></ul> | C | 3 |
 | Booking System  | <ul><li>As a learner, I want to book tutor time so that I manage my time easier.</li></ul> | <ul><li>Booked time will show on personal time table</li></ul> | C | 3 |
 
-**NOTED: MORE USER STORIES COULD BE ADDED**
+>[!NOTE]
+>**MORE USER STORIES COULD BE ADDED**
