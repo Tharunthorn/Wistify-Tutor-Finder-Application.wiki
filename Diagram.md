@@ -4,7 +4,6 @@
 
 
 
-# UML Diagram
-
+# Domain Model
 ![Wistify-2](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/assets/92812914/f40d6740-9521-40c6-8c49-fd797b086b2e)
 
