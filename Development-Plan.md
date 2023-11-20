@@ -27,7 +27,7 @@ At the beginning of each iteration, our team will have a discussion about the go
 | 4 |  |
 
 # Technology and Tools
-1. Django Framework
+1. Django REST Framework
 2. Vite
 3. SQL
 4. HTML and CSS
