@@ -32,6 +32,7 @@ At the beginning of each iteration, our team will have a discussion about the go
 3. SQL
 4. HTML and CSS
 5. Visual Studio Code
-6. Git Version control
-7. GitHub and Wiki
+6. PyCharm
+7. Git Version control
+8. GitHub and Wiki
 
