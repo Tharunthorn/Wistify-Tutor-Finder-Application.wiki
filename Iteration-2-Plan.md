@@ -12,7 +12,8 @@ Landing page is displaying as expected.
 
 # Acceptance Criteria
 
-1. Navigation bar is displaying as close as the demo.
+1. The web landing page needs to be substantial
+2. Navigation bar is displaying as close as the demo.
 
 # Task
 
