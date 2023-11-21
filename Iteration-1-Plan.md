@@ -13,6 +13,7 @@ Discussion of main scopes in the project. Make sure that everyone in the team ha
 # Acceptance Criteria
 
 1. Everyone is clear on the goal of the project.
+2. Front-end and Back-end web developing teams are allocated clearly.
 
 # Task
 
