@@ -1,5 +1,5 @@
 # Process
-The process will be allocated into 5 iterations. Each iteration has a different duration depends on the tasks' context.
+The process will be allocated into 4 iterations. Each iteration has a different duration depends on the tasks' context.
 
 At the beginning of each iteration, our team will have a discussion about the goal or the tasks to be completed and finally at the end of the iteration, retrospective will be organized.
 
