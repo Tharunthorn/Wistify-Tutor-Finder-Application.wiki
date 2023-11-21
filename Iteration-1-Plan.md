@@ -7,7 +7,8 @@ Discussion of main scopes in the project. Make sure that everyone in the team ha
 
 # Milestone
 
-1. Setup for the project is implemented.
+1. The application tasks can be identified with the reference of the user stories
+2. Mockup illustrates our team the figure of the landing page interface
 
 # Acceptance Criteria
 
