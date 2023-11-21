@@ -7,8 +7,8 @@ Landing page is displaying as expected.
 
 # Milestone
 
-1. Continuation of setup for the project is implemented.
-2. Navigation bar in main page is available and have certain options.
+1. The user interface can be displayed while executing
+2. Our team can follow the coding standards for the further coding implementation
 
 # Acceptance Criteria
 
