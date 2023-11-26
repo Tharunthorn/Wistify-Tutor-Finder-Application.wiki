@@ -14,8 +14,8 @@ At the beginning of each iteration, our team will have a discussion about the go
 |   | Contribute the Code Guide |
 |3|A learner needs to authenticate (login) in order to rate a tutor|
 ||Student and tutor can edit their profile|
-||A learner can rate tutor (login required)|
-||A learner can search for tutor using search bar|
+||A learner can rate a tutor (login required)|
+||A learner can search for a tutor using search bar|
 
 
 # Milestones
