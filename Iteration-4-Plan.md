@@ -1,29 +1,23 @@
 ## Goal
 
-Our goal is testing and deployment an application to assure that it is ready to be published for everyone to be used
+Our goal is testing and deployment an application to assure that it is ready to be published for visitors to be used
 
 ## New Features
 
-1. A student must authenticate (login) in order to schedule a meeting with the tutor.
-2. A tutor must also authenticate (login) in order to access their account and have the meeting confirmed officially.
-3. Student and tutor can edit their profile.
-4. If any side (Student or Tutor) cancel the meeting after schedule, they will receive the penalty.
+1. User Guide 
+2. Generated URL for visitors accessing.
 
 
 ## Milestone
 
-1. Implement user authentication functionality to allow visitors to log in or sign up.
-2. Implement profile feature.
-3. Navigation bar is leading to some page.
-4. Penalty feature is implemented.
-5. Timetable page is implemented.
+1. All the viewers can access the web application
+2. The web application can work under our group regulation.
 
 ## Acceptance Criteria
 
-1. Users can create accounts and log in with their credentials.
-2. Profile is editable for both student and tutor.
-3. Timetable is displaying correctly.
-4. Option in navigation bar is directing. to the correct page.
+1. The generated URL needs to not contain any errors.
+2. User Guide needs to be concise
+3. The application needs to pass every tests
 
 ## Tasks
 
