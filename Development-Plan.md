@@ -29,7 +29,8 @@ At the beginning of each iteration, our team will have a discussion about the go
 | 3 | Visitors have an option to log in or sign up |
 |   | Profile Information is changeable after registration |
 |   | Rating will be a factor for tutor selection   |
-| 4 |  |
+| 4 | All the viewers can access the web application |
+|   |The web application can work under our group regulation |
 
 # Technology and Tools
 1. Django REST Framework
