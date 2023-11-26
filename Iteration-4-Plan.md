@@ -11,11 +11,11 @@ Our goal is testing and deployment an application to assure that it is ready to 
 ## Milestone
 
 1. All the viewers can access the web application
-2. The web application can work under our group regulation.
+2. The web application can work under our group regulation
 
 ## Acceptance Criteria
 
-1. The generated URL needs to not contain any errors.
+1. The generated URL needs to not contain any errors
 2. User Guide needs to be concise
 3. The application needs to pass every tests
 
