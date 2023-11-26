@@ -1,4 +1,4 @@
-According to the restriction of time and human resources. We considered to propose the Project Decision Log for a new planning.  
+According to the restriction of time and human resources. Our team considered to propose the Project Decision Log for a new planning.  
 
 | No.  | Decision Details | Impact | Proposed Date | Proposed By | Approved By |
 | :---: | ------------- | ---- | :---: | :---: | :---: |
