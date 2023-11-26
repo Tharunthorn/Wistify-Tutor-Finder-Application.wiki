@@ -1,29 +1,28 @@
 ## Goal
 
-Objectives of this iteration is to speed run and cover most of the important features as much as possible.
+Objectives of this iteration is to do hurry and cover most of the important features as much as possible.
 
 ## New Features
 
-1. A student must authenticate (login) in order to schedule a meeting with the tutor.
-2. A tutor must also authenticate (login) in order to access their account and have the meeting confirmed officially.
-3. Student and tutor can edit their profile.
-4. If any side (Student or Tutor) cancel the meeting after schedule, they will receive the penalty.
+1. A learner needs to authenticate (login) in order to rate a tutor.
+2. Student and tutor can edit their profile.
+3. A learner can rate tutor (login required)
+4. A learner can search for tutor using search bar.
 
 
 ## Milestone
 
-1. Implement user authentication functionality to allow visitors to log in or sign up.
-2. Implement profile feature.
-3. Navigation bar is leading to some page.
-4. Penalty feature is implemented.
-5. Timetable page is implemented.
+1. Visitors have an option to log in or sign up.
+2. Profile Information is changeable after registration.
+3. Rating will be a factor for tutor selection. 
 
 ## Acceptance Criteria
 
 1. Users can create accounts and log in with their credentials.
-2. Profile is editable for both student and tutor.
-3. Timetable is displaying correctly.
-4. Option in navigation bar is directing. to the correct page.
+2. Profile Information is editable for both student and tutor.
+3. Rating result needs to be visible by everyone.
+4. Options in navigation bar need to direct to the correct page.
+5. Search bar needs to display the result correspond to the searching words
 
 ## Tasks
 
