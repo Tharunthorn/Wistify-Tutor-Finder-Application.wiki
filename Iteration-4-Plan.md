@@ -1,6 +1,6 @@
 ## Goal
 
-Our goal is testing and deployment 
+Our goal is testing and deployment an application to assure that it is ready to be published for everyone to be used
 
 ## New Features
 
