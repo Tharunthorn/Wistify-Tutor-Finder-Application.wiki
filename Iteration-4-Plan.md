@@ -5,7 +5,7 @@ Our goal is testing and deployment an application to assure that it is ready to 
 ## New Features
 
 1. User Guide 
-2. Generated URL for visitors accessing.
+2. Generated URL for visitors accessing
 
 
 ## Milestone
