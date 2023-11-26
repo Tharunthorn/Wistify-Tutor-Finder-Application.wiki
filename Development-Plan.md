@@ -16,6 +16,8 @@ At the beginning of each iteration, our team will have a discussion about the go
 ||Student and tutor can edit their profile|
 ||A learner can rate a tutor (login required)|
 ||A learner can search for a tutor using search bar|
+|4| User Guide|
+|| Generated URL for visitors accessing|
 
 
 # Milestones
