@@ -22,7 +22,9 @@ At the beginning of each iteration, our team will have a discussion about the go
 |   | Mockup illustrates our team the figure of the landing page interface |
 | 2 | The user interface can be displayed while executing |
 |   | Our team can follow the coding standards for the further coding implementation |
-| 3 |  |
+| 3 | Visitors have an option to log in or sign up |
+|   | Profile Information is changeable after registration |
+|   | Rating will be a factor for tutor selection   |
 | 4 |  |
 
 # Technology and Tools
