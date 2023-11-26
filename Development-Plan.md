@@ -12,6 +12,10 @@ At the beginning of each iteration, our team will have a discussion about the go
 |  | Initialize a code into the Git Repository |
 | 2  | Create the user interface |
 |   | Contribute the Code Guide |
+|3|A learner needs to authenticate (login) in order to rate a tutor|
+||Student and tutor can edit their profile|
+||A learner can rate tutor (login required)|
+||A learner can search for tutor using search bar|
 
 
 # Milestones
