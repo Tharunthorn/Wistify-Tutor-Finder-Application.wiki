@@ -1,6 +1,6 @@
 ## Goal
 
-Objectives of this iteration is to do hurry and cover most of the important features as much as possible.
+Objectives of this iteration is to cover the important features (searching, rating and authentication)
 
 ## New Features
 
