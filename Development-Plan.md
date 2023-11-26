@@ -18,7 +18,7 @@ At the beginning of each iteration, our team will have a discussion about the go
 
 |Iteration | Milestone|
 |:-----:| ---- |
-| 1 | The application tasks can be identified with the reference of the user stories |
+| 1 | The programming tasks can be identified with the initialized codes |
 |   | Mockup illustrates our team the figure of the landing page interface |
 | 2 | The user interface can be displayed while executing |
 |   | Our team can follow the coding standards for the further coding implementation |
