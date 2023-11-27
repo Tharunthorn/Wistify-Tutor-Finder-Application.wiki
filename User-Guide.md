@@ -1,7 +1,7 @@
-## How to Install?
+# How to Install?
 
 
-Clone the project in the user local repository
+Clone the project into the user local repository
 
 ```
 git clone https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application.git
@@ -22,6 +22,6 @@ pip install -r requirements.txt
 Run the server
 
 ```
-python manage.py rumserver
+python manage.py runserver
 ```
 
