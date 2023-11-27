@@ -35,12 +35,11 @@ At the beginning of each iteration, our team will have a discussion about the go
 |   |The web application can work under our group regulation |
 
 # Technology and Tools
-1. Django REST Framework
-2. Vite
-3. SQL
-4. HTML and CSS
-5. Visual Studio Code
-6. PyCharm
-7. Git Version control
-8. GitHub and Wiki
+1. Django Framework
+2. HTML
+3. CSS
+4. Visual Studio Code
+5. PyCharm
+6. Git Version control
+7. GitHub and Wiki
 
