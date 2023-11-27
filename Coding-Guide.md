@@ -19,9 +19,6 @@ python_code.py
 ```
 Front-End-Something
 ```
-```
-Back-End-Something
-```
 
 - In case of testing
 
