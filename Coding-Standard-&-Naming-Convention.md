@@ -1,7 +1,5 @@
-**This section will show this project's coding standard and naming convention for front-end and back-end**
+## Snake Case
+A naming convention which each gap is replaced with an underscore and all letters are written in lowercase
 
-## Back-end
-For the backend we use Python Django we decided to use snake_case naming convention and PEP8 coding standard
-
-## Front-end
-For the frontend we use vite.js Django we desicide to using camelCase naming convention and ECMAScript conding standard
+## PEP8 Coding Standard
+Python Enhancement Proposal 8 is a popular coding regulation with a purpose for readability and easy to manage
