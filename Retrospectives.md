@@ -94,7 +94,7 @@
 
 
 
-### How we adjust for the further improvement in the next project
+### How can we adjust for the further improvement in the next project
 - Our group needs to have a fixed deadline for each task
 - Time managing needs to be taken more seriously
 - Our group needs to estimate the overall skills before choosing the framework
