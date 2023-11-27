@@ -48,6 +48,53 @@
 - Since we know that our progress is going slow, we have our discussion and agree to work on our plan faster. (By shortening duration for some works and looking to implement more core functions)
 - We double face to face meeting so that we can working on together more.
 
-## Iteration 3 (6 - 12 Nov 2023)
+## Iteration 3 (6 - 27 Nov 2023)
 
-- TBA
+### Attendees
+
+| Name |
+| --- |
+| Khongnat Baibua |
+| Tharunthorn Musik |
+| Vorakorn Leechavanan |
+| Sivakorn Ruenklin |
+
+### Good Side
+
+- Each member learned a lot of logics, packages while implementing the code
+- Each member knows each other better according to the cooperation
+
+
+### Need Improvement
+
+- Our progress is slower than expected
+- Our group can't figure out the way to connect front-end development framework (Vite) and back-end development framework (Django)
+
+### How we adjust for next iteration
+
+- Our group needs to brainstorm for a new development planning
+_ The front-end development framework might be changed to Django so that it will similar to the back-end development framework
+
+## Iteration 4 (28 Nov 2023)
+
+### Attendees
+
+| Name |
+| --- |
+| Tharunthorn Musik |
+| Vorakorn Leechavanan |
+
+### Good Side
+- Our group can deploy the application successfully
+
+
+### Need Improvement
+- Some configurations such as refactoring, commenting can't be done on time
+- Our application contains a lot of bugs to be fixed
+
+
+
+### How we adjust for the further improvement in the next project
+- Our group needs to have a fixed deadline for each task
+_ Time managing needs to be taken more seriously
+_ Our group needs to estimate the overall skills before choosing the framework
