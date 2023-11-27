@@ -73,7 +73,7 @@
 ### How we adjust for next iteration
 
 - Our group needs to brainstorm for a new development planning
-- The front-end development framework might be changed to Django so that it will similar to the back-end development framework
+- The front-end development framework will be changed to Django so that it will similar to the back-end development framework
 
 ## Iteration 4 (28 Nov 2023)
 
