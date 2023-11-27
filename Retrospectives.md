@@ -96,5 +96,5 @@ _ The front-end development framework might be changed to Django so that it will
 
 ### How we adjust for the further improvement in the next project
 - Our group needs to have a fixed deadline for each task
-_ Time managing needs to be taken more seriously
-_ Our group needs to estimate the overall skills before choosing the framework
+- Time managing needs to be taken more seriously
+- Our group needs to estimate the overall skills before choosing the framework
