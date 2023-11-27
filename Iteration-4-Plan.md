@@ -18,7 +18,3 @@ Our goal is testing and deployment an application to assure that it is ready to 
 1. The generated URL needs to not contain any errors
 2. User Guide needs to be concise
 3. The application needs to pass every tests
-
-## Tasks
-
-All recorded tasks are recorded in [Iteration 3 Board](https://github.com/users/Tharunthorn/projects/6/views/3)
