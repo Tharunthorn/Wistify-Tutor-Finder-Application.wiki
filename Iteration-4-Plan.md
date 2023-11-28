@@ -2,7 +2,7 @@
 
 Our goal is testing and deployment an application to assure that it is ready to be published for visitors to be used. 
 
-For the front-end development framework changing from Vite to Django. We need to fix the code structure in the short period of time and need to assure that both front-end and back-end development codes are compatible.
+For the front-end development framework changing from Vite to Django. We need to fix the code architecture in the short period of time and need to assure that both front-end and back-end development codes are compatible.
 
 ## New Features
 
