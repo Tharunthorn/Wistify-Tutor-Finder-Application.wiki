@@ -1,7 +1,7 @@
 # How to Install?
 
 
-Clone the project into the user local repository
+In IDE terminal, Clone the project into the user local repository
 
 ```
 git clone https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application.git
