@@ -5,9 +5,9 @@ Objectives of this iteration is to cover the important features (searching, rati
 ## New Features
 
 1. A learner needs to authenticate (login) in order to rate a tutor.
-2. Student and tutor can edit their profile.
-3. A learner can rate tutor (login required)
-4. A learner can search for tutor using search bar.
+2. Both learner and tutor can edit their profile.
+3. A learner can rate and review a tutor (login required)
+4. A learner can search for a tutor using search bar.
 
 
 ## Milestone
