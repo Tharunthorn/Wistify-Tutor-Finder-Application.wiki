@@ -48,7 +48,7 @@
 - Since we know that our progress is going slow, we have our discussion and agree to work on our plan faster. (By shortening duration for some works and looking to implement more core functions)
 - We double face to face meeting so that we can working on together more.
 
-## Iteration 3 (6 - 27 Nov 2023)
+## Iteration 3 (6 - 24 Nov 2023)
 
 ### Attendees
 
@@ -75,7 +75,7 @@
 - Our group needs to brainstorm for a new development planning
 - The front-end development framework will be changed to Django so that it will similar to the back-end development framework
 
-## Iteration 4 (28 Nov 2023)
+## Iteration 4 (25 - 27 Nov 2023)
 
 ### Attendees
 
