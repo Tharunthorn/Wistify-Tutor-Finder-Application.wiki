@@ -86,6 +86,7 @@
 
 ### Good Side
 - Our group can deploy the application successfully
+- Front-end development and back-end development codes work together properly
 
 
 ### Need Improvement
