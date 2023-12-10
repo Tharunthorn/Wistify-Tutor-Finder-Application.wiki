@@ -15,6 +15,7 @@ Here's a project documentation for Wistify web application project.
 * [Iteration 4 Plan](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Iteration-4-Plan)
 * [Task Board](https://github.com/users/Tharunthorn/projects/6)
 * [Retrospectives](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Retrospectives)
+* [Project Proposal and Presentation Slides](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Project-Proposal-and-Presentation-Slides)
 * [Project Decision Log](https://github.com/Tharunthorn/Wistify-Tutor-Finder-Application/wiki/Project-Decision-Log)
 
 
