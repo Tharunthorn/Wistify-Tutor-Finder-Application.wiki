@@ -19,6 +19,12 @@ Install all the requirement packages in the requirements.txt file
 pip install -r requirements.txt
 ```
 
+Migrate all the project properties
+
+```
+python manage.py migrate
+```
+
 Run the server
 
 ```
